@@ -1,0 +1,49 @@
+name: uhf_media
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  desktop_drop: ^0.8.4
+  ffi: ^2.2.0
+  fftea: ^1.5.0+1
+  file_picker: ^13.1.0
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.6.0
+  intl: any
+  media_kit: ^1.2.6
+  media_kit_libs_video: ^1.0.7
+  media_kit_video: ^2.0.1
+  path: ^1.9.1
+  win32: ^6.4.0
+  window_manager: ^0.5.2
+  windows_single_instance: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # Source of the icon glyphs for tool/subset_icons.py; its fonts are not bundled.
+  material_symbols_icons: ^4.2960.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+  fonts:
+    - family: UhfIcons
+      fonts:
+        - asset: assets/fonts/UhfIcons.ttf
+    - family: IBMPlexSans
+      fonts:
+        - asset: assets/fonts/IBMPlexSans-Variable.ttf
+    - family: IBMPlexMono
+      fonts:
+        - asset: assets/fonts/IBMPlexMono-Regular.ttf
+        - asset: assets/fonts/IBMPlexMono-Medium.ttf
+          weight: 500
